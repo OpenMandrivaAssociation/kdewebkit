@@ -16,6 +16,7 @@ BuildRequires: cmake(KF5DocTools)
 BuildRequires: cmake(Qt5WebKitWidgets)
 BuildRequires: cmake(Qt5Designer)
 BuildRequires: cmake(ECM)
+BuildRequires: extra-cmake-modules-plasma5
 BuildRequires: cmake(KF5Config)
 BuildRequires: cmake(KF5CoreAddons)
 BuildRequires: cmake(KF5KIO)
